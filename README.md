@@ -158,3 +158,7 @@ The key decides which tools the agent sees.
 - [Help centre](https://help.faqhub.io/)
 - [Pricing](https://www.faqhub.io/pricing/)
 - [Privacy](https://www.faqhub.io/privacy/) and [Terms](https://www.faqhub.io/terms/)
+
+## Licence
+
+The files in this repository are available under the [MIT License](LICENSE). The licence does not cover the FAQ Hub service, its source code, or the FAQ Hub name and logo. The [Terms](https://www.faqhub.io/terms/) apply to the service.
